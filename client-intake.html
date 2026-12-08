@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Client Intake Form — TwoRoots Consulting</title>
+  <meta name="description" content="New Client Intake Form for TwoRoots Consulting — share your CRM, ERP, and AI Solutions environment and project goals." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#040b16" />
+  <link rel="canonical" href="https://two-roots-consulting.vercel.app/client-intake.html" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="manifest" href="site.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;1,9..144,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 5h14M12 5v9" />
+            <path d="M12 14c-2.5 2-4.5 3.5-6 6M12 14c2.5 2 4.5 3.5 6 6M12 14v7" />
+          </svg>
+        </span>
+        <span><span class="brand-name-two">Two</span><span class="brand-name-roots">Roots</span></span>
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Switch theme">
+          <span aria-hidden="true">☀</span><span>Light</span>
+        </button>
+        <a href="index.html" class="btn btn-ghost">← Back to site</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="subpage-hero">
+      <div class="container-narrow">
+        <div class="eyebrow">NEW CLIENT INTAKE</div>
+        <h1>Let's get to know your organization.</h1>
+        <p class="lead">Share your current CRM, ERP, and AI Solutions landscape so our founding partners can prepare a focused first conversation.</p>
+      </div>
+    </section>
+
+    <section style="padding-bottom:84px;">
+      <div class="container-narrow">
+        <form id="intakeForm">
+          <!-- 01 Client Information -->
+          <div class="legal-card">
+            <div class="card-index">01 // CLIENT INFORMATION</div>
+            <h3>Organization &amp; Primary Contact</h3>
+            <div class="form-grid" style="margin-top:18px;">
+              <div class="field">
+                <label for="c-company">Company Name *</label>
+                <input id="c-company" name="Company Name" type="text" required placeholder="Acme Corporation" />
+              </div>
+              <div class="field">
+                <label for="c-contact">Primary Contact Name *</label>
+                <input id="c-contact" name="Primary Contact Name" type="text" required placeholder="Jordan Smith" />
+              </div>
+              <div class="field">
+                <label for="c-title">Title</label>
+                <input id="c-title" name="Title" type="text" placeholder="VP of Technology / Operations" />
+              </div>
+              <div class="field">
+                <label for="c-email">Email Address *</label>
+                <input id="c-email" name="Email Address" type="email" required placeholder="jordan@company.com" />
+              </div>
+              <div class="field">
+                <label for="c-phone">Phone Number</label>
+                <input id="c-phone" name="Phone Number" type="tel" placeholder="(555) 555-0123" />
+              </div>
+              <div class="field">
+                <label for="c-web">Company Website</label>
+                <input id="c-web" name="Company Website" type="url" placeholder="https://company.com" />
+              </div>
+              <div class="field">
+                <label for="c-size">Company Size (Employees)</label>
+                <select id="c-size" name="Company Size">
+                  <option value="">Select size...</option>
+                  <option>1 – 50</option>
+                  <option>51 – 250</option>
+                  <option>251 – 1,000</option>
+                  <option>1,000 – 5,000</option>
+                  <option>5,000+</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="c-industry">Industry</label>
+                <select id="c-industry" name="Industry">
+                  <option value="">Select industry...</option>
+                  <option>Insurance &amp; Financial Services</option>
+                  <option>Retail &amp; E-Commerce</option>
+                  <option>Banking &amp; Capital Markets</option>
+                  <option>Technology &amp; SaaS</option>
+                  <option>Mid-Size Enterprise</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <!-- 02 Current Technology Environment -->
+          <div class="legal-card">
+            <div class="card-index">02 // TECHNOLOGY ENVIRONMENT</div>
+            <h3>CRM, ERP &amp; AI Solutions Stack</h3>
+            <div class="form-grid" style="margin-top:18px;">
+              <div class="field">
+                <label for="t-crm">Primary CRM / Platform in Use</label>
+                <select id="t-crm" name="Primary CRM Platform">
+                  <option value="">Select...</option>
+                  <option>Salesforce (Sales / Service / Revenue Cloud)</option>
+                  <option>Microsoft Dynamics 365</option>
+                  <option>ServiceNow</option>
+                  <option>Custom / Legacy In-House CRM</option>
+                  <option>Evaluating / Not Yet Selected</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="t-erp">ERP / Core Systems</label>
+                <input id="t-erp" name="ERP & Core Systems" type="text" placeholder="PeopleSoft, Workday, SAP, Finance Core..." />
+              </div>
+              <div class="field">
+                <label for="t-tenure">How long have these platforms been live?</label>
+                <input id="t-tenure" name="Platform Tenure" type="text" placeholder="e.g., 3 years" />
+              </div>
+              <div class="field">
+                <label for="t-admin">Internal Platform Admin / Engineering Team?</label>
+                <select id="t-admin" name="Internal Admin Team">
+                  <option value="">Select...</option>
+                  <option>Yes — dedicated internal team</option>
+                  <option>Partial — shared IT resources</option>
+                  <option>No — external or no dedicated admin</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="t-ai">AI Solutions &amp; Other Technology Platforms</label>
+                <textarea id="t-ai" name="AI & Other Technology Platforms" placeholder="Describe existing AI copilots, automation tools, API integrations, or customer/partner portals..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- 03 Challenge & Goals -->
+          <div class="legal-card">
+            <div class="card-index">03 // CHALLENGE &amp; GOALS</div>
+            <h3>Outcomes &amp; Priorities</h3>
+            <div class="form-grid" style="margin-top:18px;">
+              <div class="field full">
+                <label for="g-challenge">Primary Challenge or Mandate</label>
+                <textarea id="g-challenge" name="Primary Challenge" placeholder="e.g., Regulatory compliance automation, low CRM adoption, partner onboarding delays..."></textarea>
+              </div>
+              <div class="field full">
+                <label for="g-success">Definition of Success</label>
+                <textarea id="g-success" name="Definition of Success" placeholder="What measurable outcome would make this engagement a success in 90–180 days?"></textarea>
+              </div>
+              <div class="field">
+                <label for="g-prior">Worked with a consulting firm before?</label>
+                <select id="g-prior" name="Worked With Consulting Firm Before">
+                  <option value="">Select...</option>
+                  <option>Yes</option>
+                  <option>No</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="g-prior-notes">What worked well / what did not?</label>
+                <input id="g-prior-notes" name="Prior Consulting Experience" type="text" placeholder="Optional context" />
+              </div>
+            </div>
+          </div>
+
+          <!-- 04 Project Details -->
+          <div class="legal-card">
+            <div class="card-index">04 // PROJECT DETAILS</div>
+            <h3>Timeline, Budget &amp; Referral</h3>
+            <div class="form-grid" style="margin-top:18px;">
+              <div class="field">
+                <label for="p-start">Desired Start Date</label>
+                <input id="p-start" name="Desired Start Date" type="date" />
+              </div>
+              <div class="field">
+                <label for="p-timeline">Estimated Timeline</label>
+                <input id="p-timeline" name="Estimated Timeline" type="text" placeholder="e.g., 8–12 weeks" />
+              </div>
+              <div class="field">
+                <label for="p-budget">Budget Range</label>
+                <select id="p-budget" name="Budget Range">
+                  <option value="">Select range...</option>
+                  <option>Under $5,000</option>
+                  <option>$5,000 – $10,000</option>
+                  <option>$10,000 – $25,000</option>
+                  <option>$25,000+</option>
+                  <option>Open to discussion</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="p-source">Referral Source</label>
+                <select id="p-source" name="Referral Source">
+                  <option value="">Select...</option>
+                  <option>LinkedIn</option>
+                  <option>Referral</option>
+                  <option>Google Search</option>
+                  <option>Partner Directory</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="field full">
+                <label for="p-ref">Referred By</label>
+                <input id="p-ref" name="Referred By" type="text" placeholder="Name or organization (if applicable)" />
+              </div>
+              <div class="field full">
+                <label for="p-notes">Additional Notes</label>
+                <textarea id="p-notes" name="Additional Notes" placeholder="Anything else our team should review prior to our first call..."></textarea>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;padding:15px 24px;">Submit Intake Form</button>
+          <p style="text-align:center;color:var(--text-muted);font-size:13.5px;margin-top:12px;">
+            This opens your email client with your responses pre-filled, addressed to our team — nothing is sent automatically without your review.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-narrow footer-bottom" style="padding-top:0;border-top:none;">
+      <span>© 2026 TwoRoots Consulting LLC.</span>
+      <span style="display:flex;gap:18px;">
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="terms-and-conditions.html">Terms</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

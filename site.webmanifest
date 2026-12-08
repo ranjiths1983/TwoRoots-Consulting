@@ -1,0 +1,16 @@
+{
+  "name": "TwoRoots Consulting",
+  "short_name": "TwoRoots",
+  "description": "Boutique, senior-led consulting for CRM, ERP, and AI Solutions strategy and delivery.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#040b16",
+  "theme_color": "#040b16",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
